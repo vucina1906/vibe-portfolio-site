@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import '../styles/globals.css';
+
+const projects = [
+  {
+    title: '[PLACEHOLDER] Project One',
+    description:
+      '[PLACEHOLDER] Brief description of the first project. What it is, who it helps, and why it matters.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Two',
+    description:
+      '[PLACEHOLDER] Brief description of the second project. Include key outcomes or impact.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Three',
+    description:
+      '[PLACEHOLDER] Brief description of the third project. Highlight technologies or approaches used.',
+  },
+  {
+    title: '[PLACEHOLDER] Project Four',
+    description:
+      '[PLACEHOLDER] Brief description of the fourth project. Mention status (active, completed, etc.).',
+  },
+];
+---
+
+<BaseLayout
+  title="Projects"
+  description="Explore Pete McPherson's current and past projects — podcasts, courses, tools, and more."
+>
+  <Header />
+
+  <main>
+    <section class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-28">
+      <h1 class="text-5xl md:text-6xl">Projects</h1>
+      <p class="mt-6 max-w-prose text-lg leading-relaxed text-black/70">
+        [PLACEHOLDER] A curated collection of Pete's work — past, present, and in progress.
+        Replace this intro with a sentence about his project philosophy or focus areas.
+      </p>
+    </section>
+
+    <section class="border-t border-black/10">
+      <div class="mx-auto max-w-content px-6 py-16 md:px-8 md:py-20">
+        <div class="grid gap-8 md:grid-cols-2">
+          {
+            projects.map((project) => (
+              <ProjectCard
+                title={project.title}
+                description={project.description}
+              />
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t border-black/10 bg-black/[0.02]">
+      <div class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-24">
+        <NewsletterForm
+          heading="Stay in the Loop"
+          subtext="[PLACEHOLDER] New projects launch here first. Subscribe to hear about them before anyone else."
+        />
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

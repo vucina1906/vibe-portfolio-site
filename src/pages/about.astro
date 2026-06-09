@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import '../styles/globals.css';
+---
+
+<BaseLayout
+  title="About"
+  description="Learn about Pete McPherson's background, story, and what drives his work as a creator and entrepreneur."
+>
+  <Header />
+
+  <main>
+    <section class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-28">
+      <h1 class="text-5xl md:text-6xl">About Pete</h1>
+      <p class="mt-6 max-w-prose text-lg leading-relaxed text-black/70">
+        [PLACEHOLDER] Short introduction paragraph. Replace with Pete's elevator pitch or
+        a compelling opening about who he is and what he stands for.
+      </p>
+    </section>
+
+    <section class="border-t border-black/10">
+      <div class="mx-auto max-w-content px-6 py-16 md:px-8 md:py-20">
+        <div class="grid gap-12 md:grid-cols-2 md:gap-16">
+          <div>
+            <h2 class="text-2xl md:text-3xl">The Story</h2>
+            <p class="mt-4 text-base leading-relaxed text-black/70">
+              [PLACEHOLDER] Tell Pete's origin story here — where he started, pivotal moments,
+              and how he got to where he is today.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-black/70">
+              [PLACEHOLDER] Add more paragraphs about career transitions, key lessons learned,
+              or defining experiences.
+            </p>
+          </div>
+
+          <div
+            class="flex aspect-[4/3] items-center justify-center border-2 border-dashed border-black/20 bg-black/[0.02]"
+            role="img"
+            aria-label="[PLACEHOLDER] Photo of Pete McPherson"
+          >
+            <span class="font-heading text-sm font-bold uppercase tracking-wider text-black/40">
+              [PLACEHOLDER] Photo
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-t border-black/10 bg-black/[0.02]">
+      <div class="mx-auto max-w-content px-6 py-16 md:px-8 md:py-20">
+        <h2 class="text-2xl md:text-3xl">Background</h2>
+        <ul class="mt-8 space-y-6">
+          <li class="border-l-4 border-accent pl-6">
+            <h3 class="text-lg">[PLACEHOLDER] Education or Early Career</h3>
+            <p class="mt-2 text-base text-black/70">
+              [PLACEHOLDER] Brief description of educational background or early professional experience.
+            </p>
+          </li>
+          <li class="border-l-4 border-accent pl-6">
+            <h3 class="text-lg">[PLACEHOLDER] Key Accomplishment</h3>
+            <p class="mt-2 text-base text-black/70">
+              [PLACEHOLDER] Highlight a major achievement, award, or milestone.
+            </p>
+          </li>
+          <li class="border-l-4 border-accent pl-6">
+            <h3 class="text-lg">[PLACEHOLDER] Current Focus</h3>
+            <p class="mt-2 text-base text-black/70">
+              [PLACEHOLDER] What Pete is working on right now and where he's headed.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="border-t border-black/10">
+      <div class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-24">
+        <NewsletterForm />
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

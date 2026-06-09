@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import '../styles/globals.css';
+---
+
+<BaseLayout
+  title="Home"
+  description="Pete McPherson — entrepreneur, creator, and educator. Join the weekly newsletter for insights on building online."
+>
+  <Header />
+
+  <main>
+    <!-- Hero -->
+    <section class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-28">
+      <p class="font-heading text-sm font-bold uppercase tracking-widest text-accent">
+        [PLACEHOLDER] Welcome
+      </p>
+      <h1 class="mt-4 text-5xl leading-none md:text-7xl">
+        Pete McPherson
+      </h1>
+      <p class="mt-6 max-w-prose text-lg leading-relaxed text-black/70 md:text-xl">
+        [PLACEHOLDER] Entrepreneur, podcaster, and educator helping people build meaningful businesses online.
+      </p>
+
+      <div class="mt-12">
+        <NewsletterForm
+          heading="Get Weekly Insights"
+          subtext="[PLACEHOLDER] Join thousands of readers. One email per week. No spam, ever."
+        />
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="border-t border-black/10 bg-black/[0.02]">
+      <div class="mx-auto max-w-content px-6 py-20 md:px-8 md:py-24">
+        <h2 class="text-3xl md:text-4xl">What I Do</h2>
+        <p class="mt-6 max-w-prose text-base leading-relaxed text-black/70 md:text-lg">
+          [PLACEHOLDER] I create content, build products, and share what I learn along the way.
+          From podcasting to online courses, my work is focused on helping creators and
+          entrepreneurs succeed on their own terms.
+        </p>
+        <p class="mt-4 max-w-prose text-base leading-relaxed text-black/70 md:text-lg">
+          [PLACEHOLDER] Replace this section with a brief overview of Pete's current focus,
+          recent accomplishments, or what visitors should know about him.
+        </p>
+
+        <a
+          href="/projects"
+          class="mt-10 inline-block border-2 border-black bg-black px-8 py-3 font-heading text-sm font-bold uppercase tracking-wider text-white transition-colors hover:border-accent hover:bg-accent"
+        >
+          View Projects
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>

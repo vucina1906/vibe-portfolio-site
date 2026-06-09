@@ -1,0 +1,48 @@
+---
+const navLinks = [
+  { href: '/', label: 'Home' },
+  { href: '/about', label: 'About' },
+  { href: '/projects', label: 'Projects' },
+];
+
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+
+function isActive(href: string): boolean {
+  const normalized = href.replace(/\/$/, '') || '/';
+  return currentPath === normalized;
+}
+---
+
+<header class="border-b border-black/10">
+  <div class="mx-auto flex max-w-content items-center justify-between px-6 py-6 md:px-8">
+    <a
+      href="/"
+      class="font-heading text-xl font-bold uppercase tracking-wider transition-colors hover:text-accent md:text-2xl"
+    >
+      Pete McPherson
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="flex gap-6 md:gap-8">
+        {
+          navLinks.map(({ href, label }) => (
+            <li>
+              <a
+                href={href}
+                class:list={[
+                  'font-heading text-sm font-bold uppercase tracking-wider transition-colors md:text-base',
+                  isActive(href)
+                    ? 'text-accent underline decoration-2 underline-offset-4'
+                    : 'text-black hover:text-accent',
+                ]}
+                aria-current={isActive(href) ? 'page' : undefined}
+              >
+                {label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>
